@@ -18,6 +18,7 @@ Stack: Python (FastAPI, SQLAlchemy, pytest), TypeScript (Next.js, React), SQL (P
 | [b2b-revenue-attribution-pipeline](https://github.com/calebjunwoo/b2b-revenue-attribution-pipeline) | Python and SQL pipeline from ad spend to CRM revenue, checked against an independent oracle |
 | [bilingual-knowledge-search](https://github.com/calebjunwoo/bilingual-knowledge-search) | Korean and English hybrid search on PostgreSQL and pgvector with cited answers, scored on held-out questions |
 | [cross-channel-ads-dashboard](https://github.com/calebjunwoo/cross-channel-ads-dashboard) | Next.js app that connects Google Ads and Meta through OAuth and compares them side by side |
+| [growth-metrics-kit](https://github.com/calebjunwoo/growth-metrics-kit) | Python calculators for CAC payback, LTV, K-factor and A/B sample size, on PyPI. The sample-size formula is checked by simulation. |
 
 Most client work lives in private repositories, so the contribution graph includes private activity. Public repos run on sample or synthetic data.
 
