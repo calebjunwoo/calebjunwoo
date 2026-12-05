@@ -19,6 +19,7 @@ Stack: Python (FastAPI, SQLAlchemy, pytest), TypeScript (Next.js, React), SQL (P
 | [bilingual-knowledge-search](https://github.com/calebjunwoo/bilingual-knowledge-search) | Korean and English hybrid search on PostgreSQL and pgvector with cited answers, scored on held-out questions |
 | [cross-channel-ads-dashboard](https://github.com/calebjunwoo/cross-channel-ads-dashboard) | Next.js app that connects Google Ads and Meta through OAuth and compares them side by side |
 | [growth-metrics-kit](https://github.com/calebjunwoo/growth-metrics-kit) | Python calculators for CAC payback, LTV, K-factor and A/B sample size, on PyPI. The sample-size formula is checked by simulation. |
+| [ads-mcp-server](https://github.com/calebjunwoo/ads-mcp-server) | TypeScript MCP server that lets an AI assistant read Google Ads and Meta Ads data, read-only, with a built-in anomaly check. Runs on synthetic data out of the box, on npm. 74 tests. |
 
 Most client work lives in private repositories, so the contribution graph includes private activity. Public repos run on sample or synthetic data.
 
