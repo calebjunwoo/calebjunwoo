@@ -15,6 +15,6 @@ Stack: Python, TypeScript, SQL, MCP
 | [bilingual-knowledge-search](https://github.com/calebjunwoo/bilingual-knowledge-search) | Korean and English search over documents, with cited answers. |
 | [growth-metrics-kit](https://github.com/calebjunwoo/growth-metrics-kit) | Python calculators for CAC payback, LTV, K-factor and A/B sample size. On PyPI. |
 
-Most client work is in private repositories, so the contribution graph includes private activity. Public versions ship with sample data so they can be evaluated without client credentials.
+These are public versions of tools I first built for client ad accounts. I rewrote them with sample data and published them in December 2026, which is why the repos are new. The client versions stay private and are not shared, even in interviews. The contribution graph includes private activity.
 
 [calebjunwoo.com](https://calebjunwoo.com) · [LinkedIn](https://www.linkedin.com/in/caleb-junwoo-park)
