@@ -6,8 +6,7 @@ Stack: Python, TypeScript, SQL, MCP
 
 | Repo | What it is |
 |---|---|
-| [ads-dashboard](https://github.com/calebjunwoo/cross-channel-ads-dashboard) | Self-hosted marketing dashboard: Google Ads and Meta against Shopify or GA4 revenue, weekly findings, a budget planner with a range on the gain, roles and a Monday report. Docker or Vercel. |
-| [server-side-tracking](https://github.com/calebjunwoo/server-side-tracking) | Conversion tracking server for one client: website, Shopify, WooCommerce, HubSpot and Salesforce events, deduplicated, hashed and consent-checked, sent to Meta CAPI, Google Ads and GA4. Mock, test and live modes; Docker. |
+| [ads-dashboard](https://github.com/calebjunwoo/ads-dashboard) | Self-hosted marketing dashboard with its own conversion tracking. Google Ads and Meta against Shopify or GA4 revenue, weekly findings, a budget planner with a range on the gain, roles and a Monday report. The tracking server sends website, Shopify, WooCommerce and CRM conversions to Meta CAPI, Google Ads and GA4, and the dashboard shows what got through. Docker or Vercel. |
 | [incrementality-lab](https://github.com/calebjunwoo/incrementality-lab) | Synthetic-control geo experiment analysis, with repeated checks of false positives and interval coverage on simulated data. |
 | [budget-optimizer](https://github.com/calebjunwoo/budget-optimizer) | Channel-response curves and constrained weekly budget allocation, with bootstrap ranges and checks against simulated ground truth. |
 | [ads-mcp-server](https://github.com/calebjunwoo/ads-mcp-server) | TypeScript MCP server that lets an AI assistant read Google Ads and Meta Ads data, read-only. Runs on synthetic data by default. On npm. |
