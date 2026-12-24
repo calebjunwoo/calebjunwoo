@@ -1,13 +1,13 @@
-### Caleb Junwoo Park
+### Creator. Marketer. Builder.
 
-Growth and performance marketer in Melbourne. I build the tools I use on client accounts: reporting, conversion tracking, experiments and budget decisions.
+Marketing at the core, with the code to take growth from first idea to proven result, solo. Based in Melbourne.
 
-| | What I use it for |
+| | |
 |---|---|
-| [ads-dashboard](https://github.com/calebjunwoo/ads-dashboard) | The first thing I set up for a new client. Google Ads and Meta against Shopify or GA4 revenue in one currency, what changed this week and why, a budget split with a range on the gain, and a Monday report. Its conversion tracking server sends website, Shopify, WooCommerce and CRM conversions to Meta CAPI, Google Ads and GA4, and the dashboard shows what got through. TypeScript, self-hosted with Docker or on Vercel. [Live demo](https://ads-dashboard-demo-gamma.vercel.app) on sample data. |
-| [growth-analytics](https://github.com/calebjunwoo/growth-analytics) | The analysis behind budget calls. Unit economics, geo experiments that show whether the ads caused the sales, and budget splits that use those experiments. One Python package; each part is checked against simulated data where the answer is known. |
-| [ads-mcp-server](https://github.com/calebjunwoo/ads-mcp-server) | How I work with ad accounts through an AI assistant. It reads Google Ads and Meta Ads data, read-only, over MCP. TypeScript, on npm. |
+| [**ads-dashboard**](https://github.com/calebjunwoo/ads-dashboard) | Google Ads and Meta against real revenue: what changed and whether it is more than chance, which campaigns pay back, and where the next dollar should go. Comes with a conversion tracking server for websites, shops and CRMs that sends to Meta CAPI, Google Ads and GA4. Built for online stores, subscription apps and B2B SaaS. TypeScript, Next.js, PostgreSQL. [Live demo](https://ads-dashboard-demo-gamma.vercel.app) on sample data. |
+| [**growth-analytics**](https://github.com/calebjunwoo/growth-analytics) | Did the ads cause the sales? Geo experiments, unit economics and budget splits in one Python package, each part checked against simulated data where the answer is known. |
+| [**ads-mcp-server**](https://github.com/calebjunwoo/ads-mcp-server) | Read-only Google Ads and Meta Ads data for AI assistants. TypeScript, [on npm](https://www.npmjs.com/package/ads-mcp-server). |
 
-These are public rewrites of tools I first built for client work, published in December 2026 with sample data. Client versions and client data stay private.
+Public rewrites of tools first built for client work, published in December 2026 with sample data. Client versions and client data stay private.
 
 [calebjunwoo.com](https://calebjunwoo.com) · [LinkedIn](https://www.linkedin.com/in/caleb-junwoo-park)
